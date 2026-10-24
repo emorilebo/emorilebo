@@ -14,7 +14,6 @@ I’m the Technical Product Owner for GlobalMPC and build Sether and Trackshon a
 
 | Product | My work |
 | --- | --- |
-| **[GlobalMPC](https://globalmpc.tech)** | Product ownership across roadmap, specifications, acceptance criteria and release coordination. Delivered the waitlist dApp to BNB Smart Chain mainnet; work includes a [Flutter self-custody wallet](https://github.com/globalmpc/globalmpc-mobile), onboarding and pre-release security reviews. Provided product oversight for launch-funnel analytics and BscScan reconciliation in collaboration with the implementation team. |
 | **[Sether](https://github.com/raeven-co/sether)** | Founder. TypeScript and Python SDKs replace supported personal-data patterns before model calls and restore recognized tokens locally. Work includes streaming boundaries, the [sandbox](https://setherai.vercel.app/#sandbox), browser extension, developer onboarding and pricing design. |
 | **[Trackshon](https://trackshon.com/try)** | Founder-built product for positioning research and customer discovery. Turns a product URL into analysis, relevant public conversations and context-specific reply drafts, with human review and an activity ledger. |
 | **[Shelta](https://www.myshelta.com/)** | Mobile, backend API integration and AI delivery: Flutter property workflows, streaming chat, configurable model providers, PostgreSQL/pgvector retrieval, CRM and operational tooling. |
