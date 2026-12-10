@@ -2,11 +2,12 @@
 
 # Godfrey Lebo
 
-**Technical Product Manager & Product Owner · AI Security Engineer · Founder**
+**Senior Backend & Product Engineer · AI Security · Founder of Sether**
 
-I take products from the problem and roadmap through implementation, release and go-to-market. I still write the code: backend services, AI integrations, Flutter applications and Rust tools.
+I build backend services, AI-agent integrations, Flutter applications and Rust tools, and I stay responsible for them through release.
 
-I’m the Technical Product Owner for GlobalMPC and build Sether and Trackshon at Raeven. My wider backend and technical-lead work at Must Company supports a fintech product serving **90,000 daily active users**.
+- **Must Company**, Senior Backend Engineer & Technical Lead: event-driven NestJS services for a fintech platform serving **90,000 daily active users**. I lead the backend AI-agent platform and own backend security.
+- **Raeven**, founder: I build [Sether](https://github.com/raeven-co/sether) and [Trackshon](https://trackshon.com/try).
 
 [Portfolio](https://godfreylebo.dev) · [LinkedIn](https://www.linkedin.com/in/godfreylebo/) · [X](https://x.com/emori_lebo) · [Email](mailto:emorylebo@gmail.com)
 
@@ -21,10 +22,11 @@ I’m the Technical Product Owner for GlobalMPC and build Sether and Trackshon a
 
 ## How I work
 
-- **Product management and ownership:** turn customer problems into scope, priorities, roadmaps and acceptance criteria; coordinate stakeholders and carry decisions through release.
-- **AI and application security:** build controls around model inputs, agent permissions, retrieval, authentication and transaction workflows. Test failure cases and make the limits explicit.
-- **Go-to-market:** connect positioning, working demos, pricing, onboarding, documentation and customer feedback to the product itself.
 - **Engineering:** TypeScript, Node.js, NestJS, Next.js, Flutter/Dart, Rust, Python, PostgreSQL, Redis and AWS.
+- **AI and application security:** build controls around model inputs, agent permissions, retrieval, authentication and transaction workflows. Test failure cases and make the limits explicit.
+- **Smart-contract and wallet security:** multi-round Solidity / OpenZeppelin security reviews (EIP-712 signatures, role and ownership design), pre-broadcast validation for sponsored-gas transactions, non-custodial BIP-39 / BIP-44 wallets.
+- **Product management and ownership:** turn customer problems into scope, priorities, roadmaps and acceptance criteria; coordinate stakeholders and carry decisions through release.
+- **Go-to-market:** connect positioning, working demos, pricing, onboarding, documentation and customer feedback to the product itself.
 
 ## QA and test automation
 
