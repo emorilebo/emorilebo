@@ -6,7 +6,6 @@
 
 I build backend services, AI-agent integrations, Flutter applications and Rust tools, and I stay responsible for them through release.
 
-- **Must Company**, Senior Backend Engineer & Technical Lead: event-driven NestJS services for a fintech platform serving **90,000 daily active users**. I lead the backend AI-agent platform and own backend security.
 - **Raeven**, founder: I build [Sether](https://github.com/raeven-co/sether) and [Trackshon](https://trackshon.com/try).
 
 [Portfolio](https://godfreylebo.dev) · [LinkedIn](https://www.linkedin.com/in/godfreylebo/) · [X](https://x.com/emori_lebo) · [Email](mailto:emorylebo@gmail.com)
@@ -24,7 +23,8 @@ I build backend services, AI-agent integrations, Flutter applications and Rust t
 
 - **Engineering:** TypeScript, Node.js, NestJS, Next.js, Flutter/Dart, Rust, Python, PostgreSQL, Redis and AWS.
 - **AI and application security:** build controls around model inputs, agent permissions, retrieval, authentication and transaction workflows. Test failure cases and make the limits explicit.
-- **Smart-contract and wallet security:** multi-round Solidity / OpenZeppelin security reviews (EIP-712 signatures, role and ownership design), pre-broadcast validation for sponsored-gas transactions, non-custodial BIP-39 / BIP-44 wallets.
+- **Smart-contract and wallet security:** Solidity / OpenZeppelin security reviews (EIP-712 signatures, role and ownership design), release gating, and non-custodial BIP-39 / BIP-44 key handling.
+- **Payments backends and AI agents:** event-driven NestJS services on AWS for a high-traffic fintech platform, idempotent money-moving paths, and a backend AI-agent platform I lead.
 - **Product management and ownership:** turn customer problems into scope, priorities, roadmaps and acceptance criteria; coordinate stakeholders and carry decisions through release.
 - **Go-to-market:** connect positioning, working demos, pricing, onboarding, documentation and customer feedback to the product itself.
 
